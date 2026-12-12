@@ -1,0 +1,17 @@
+openai>=1.40
+SpeechRecognition>=3.10
+sounddevice>=0.4.6
+numpy
+openwakeword==0.6.0
+onnxruntime
+pyttsx3
+certifi
+psutil
+pyautogui
+pygetwindow
+pyperclip
+pywinauto
+pycaw
+comtypes
+screen-brightness-control
+send2trash
